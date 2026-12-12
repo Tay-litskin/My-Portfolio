@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Tayshawn's Portfolio</title>
+   <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<!-- header will hold the menu and page title -->
+  <header>
+    <buttton id="btnMenu">&#9776;</buttton>
+    <!-- the menu should be located in a nac section for best layout/practice - screenreaders, etc. -->
+    <nav id="navLinks">
+      <!-- we are going to structure our menu with an unordered list -->
+      <ul>
+        <liv<a href="#home">Home</a></liv>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    
+  </header>
+  <main>
+    <!-- 1. Home -->
+    <section id="home"
+      
+      <h1>Tayshawn's Portfolio</h1>
+
+      <!-- if you would like to add an image from Codepen, use a publicly available image, such as one from unsplash -->
+      <img class="beach sundown-image" src="https://images.unsplash.com/photo-1796161473935-1da8ddd7531e?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="early sunrise at beach">
+
+      <p> Hi, I'm Tayshawn, I like exploring nature and working out </p>
+    </section>
+
+    <!-- 2. Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <!-- this will be the container for the projects so they have flexiable display -->
+      <div class="flex-container">
+        <!-- <a href="https://www.uat.edu"> -->
+        <article class="flex-column">
+          <h3>No Projects Available</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Contact -->
+    <section id="contact"
+      <h2>Contact Me</h2>
+      <p> Use this form to get in contact with me!</p>
+      <form>
+        <div>
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="name"> <required*></required>
+        </div>
+        <div>
+          <label for="email">Your Email:</label>
+          <input type="email" id="email" name="email">
+        </div>
+        <div>
+          <label for="message">Your Message:</label>
+        </div>
+        <div>
+          <textarea cols="30" rows="5" id="message" name="message"></textarea>
+        </div>
+        <div>
+          <button>Send Message!</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <script src="./script.js"></script>
+  </body>
+</html>
