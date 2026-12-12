@@ -1,0 +1,152 @@
+body{
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* if you want the menu bar to still be available as the user scrolls, you can mkae it sticky  */
+header{
+  position: sticky;
+  top: 0;
+}
+
+/* default styles for the hamburger menu button */
+#btnMenu{
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* this gives us the blue bar behind the menu */
+nav{
+  background-color: orange;
+  color: white;
+  }
+
+nav ul{
+  margin: 0;
+  list-style: none;
+  /* by setting display flex, the items will be default go across the screen */
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 10px;
+}
+
+nav ul li a{
+  /* this gets rid of the default underline of a link */
+  text-decoration: none;
+  color: white;
+  padding: 8px;
+  font-size: large;
+}
+
+nav ul li a:hover{
+  color: lightgray;
+}
+
+/* this gives the illsuion that each section is its own page */
+section{
+  min-height: 50vh;
+}
+
+.flex-container{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.flex-colum{
+  border: 3px solid black;
+  background-color: lightcoral;
+  color: navy;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px;
+  /* symmetrical shadow - to offset the shadow change the 0s as desired */
+  box-shadow: 0 0 15px navy;
+}
+
+.hero-image{
+  max-width: 1000px;
+  width: 18%;
+  border-radius: 10px;
+  border: 2px solid steelblue;
+  box-shadow: 0 0 10px steelblue;
+  object-fit: cover;
+  max-height: 400px;
+}
+
+a{
+  text-decoration: none;
+  color: darkblue;
+}
+
+a:hover{
+  color: steelblue;
+}
+
+form{
+  max-width: 350px;
+  margin: 0 auto;
+  background-color: steelblue;
+  border-radius: 10px; 
+  padding: 20px;
+  border: 1px solid navy;
+  box-shadow: 3px 3px 10px black;
+}
+
+
+input, textarea{
+  background-color: lightgrey;
+  norder-radius: 5px;
+  margin: 5px;
+  color: purple;
+}
+
+label{
+  color: black;
+  font-size: large;
+}
+
+button{
+  background-color: orange;
+  padding: 5px;
+  font-size: large;
+  border-radius: 5px;
+}
+
+/* any stles in the media query will only apply to the specified screen size */
+2media (max-width: 600px){
+.flex-container{
+  flex-direction: column;
+}
+
+header{
+  background-color: steelblue;
+}
+
+#btnMenu{
+  display: block;
+}
+
+#navLinks{
+  display: none;
+  flex-direction: column;
+}
+
+/* this style will be dynamically added and removed through JavaScript, so when the hamburger menu is clicked, the display of navlinks will change from none to flex */
+#navLinks.show{
+  display: flex;
+}
+
+nav ul{
+  display: block;
+  text-align: left;
+}
+
+nav ul li{
+  padding: 5px;
+}
